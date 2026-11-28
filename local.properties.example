@@ -1,0 +1,2 @@
+# Copy to local.properties and fix the path
+sdk.dir=/data/data/com.termux/files/home/android-sdk
